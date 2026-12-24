@@ -121,7 +121,7 @@ describe('legacy ImportService class-component acquisition', () => {
         }),
     );
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'S0D class parent scope',
       objects,
     });
@@ -129,7 +129,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
     });
@@ -171,7 +171,7 @@ describe('legacy ImportService class-component acquisition', () => {
       errors: ['serializer failure'],
     });
     const failedResult = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
     });
@@ -183,7 +183,7 @@ describe('legacy ImportService class-component acquisition', () => {
     expect(mockPlugin.instance.format.import).toHaveBeenCalledTimes(4);
 
     const classFilteredResult = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
       objectTypes: ['CLAS'],
@@ -255,7 +255,7 @@ describe('legacy ImportService class-component acquisition', () => {
       obj_func: '',
     });
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'S0D class parent scope',
       objects: [object],
     });
@@ -263,7 +263,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
     });
@@ -341,7 +341,7 @@ describe('legacy ImportService class-component acquisition', () => {
       obj_func: '',
     });
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'S0D class parent scope',
       objects: [object],
     });
@@ -349,7 +349,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
     });
@@ -409,7 +409,7 @@ describe('legacy ImportService class-component acquisition', () => {
         }),
     );
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'S0D class parent scope',
       objects,
     });
@@ -426,7 +426,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
       removeMissingObjects: true,
@@ -487,7 +487,7 @@ describe('legacy ImportService class-component acquisition', () => {
         }),
     );
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'existing class',
       objects,
     });
@@ -502,7 +502,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
       removeMissingObjects: true,
@@ -555,7 +555,7 @@ describe('legacy ImportService class-component acquisition', () => {
           }),
       );
       mockTransportGet.mockResolvedValue({
-        number: 'S0DK958193',
+        number: 'DEVK958193',
         description: 'S0D class parent scope',
         objects,
       });
@@ -580,7 +580,7 @@ describe('legacy ImportService class-component acquisition', () => {
       const { ImportService } =
         await import('../../../src/services/import/service');
       const result = await new ImportService().importTransport({
-        transportNumber: 'S0DK958193',
+        transportNumber: 'DEVK958193',
         outputPath,
         format: 'abapgit',
         removeMissingObjects: true,
@@ -636,7 +636,7 @@ describe('legacy ImportService class-component acquisition', () => {
         }),
     );
     mockTransportGet.mockResolvedValue({
-      number: 'S0DK958193',
+      number: 'DEVK958193',
       description: 'S0D class parent scope',
       objects,
     });
@@ -651,7 +651,7 @@ describe('legacy ImportService class-component acquisition', () => {
     const { ImportService } =
       await import('../../../src/services/import/service');
     const result = await new ImportService().importTransport({
-      transportNumber: 'S0DK958193',
+      transportNumber: 'DEVK958193',
       outputPath,
       format: 'abapgit',
       removeMissingObjects: true,
@@ -699,7 +699,7 @@ describe('legacy ImportService class-component acquisition', () => {
           }),
       );
       mockTransportGet.mockResolvedValue({
-        number: 'S0DK958193',
+        number: 'DEVK958193',
         description: 'cleanup failure',
         objects,
       });
@@ -720,7 +720,7 @@ describe('legacy ImportService class-component acquisition', () => {
       const { ImportService } =
         await import('../../../src/services/import/service');
       const result = await new ImportService().importTransport({
-        transportNumber: 'S0DK958193',
+        transportNumber: 'DEVK958193',
         outputPath,
         format: 'abapgit',
         removeMissingObjects: true,
@@ -851,7 +851,7 @@ describe('legacy ImportService class-component acquisition', () => {
         obj_func: '',
       });
       mockTransportGet.mockResolvedValue({
-        number: 'S0DK958193',
+        number: 'DEVK958193',
         description: 'DDLS secondary source read control',
         objects: [object],
       });
@@ -877,7 +877,7 @@ describe('legacy ImportService class-component acquisition', () => {
       const { ImportService } =
         await import('../../../src/services/import/service');
       const result = await new ImportService().importTransport({
-        transportNumber: 'S0DK958193',
+        transportNumber: 'DEVK958193',
         outputPath,
         format: 'abapgit',
         removeMissingObjects: true,
